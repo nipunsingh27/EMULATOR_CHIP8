@@ -1,0 +1,3 @@
+[submodule "dependency/SDL"]
+	path = dependency/SDL
+	url = https://github.com/libsdl-org/SDL.git
